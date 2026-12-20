@@ -10,7 +10,10 @@
 A programming language where syntax relies entirely on symbols for semantics.
 </p>
 
-> 说是README，其实更像是语法声明
+> [@Vingturbo](https://github.com/Vingturbo) 发表了评价:
+>
+> 说是README，其实更像是语法声明\
+> 而且就符号化而言，不如`brainfuck`
 
 ## 文档描述声明
 
@@ -38,7 +41,7 @@ A programming language where syntax relies entirely on symbols for semantics.
 ## 语法
 
 | 语句 | 说明 | 示例 | 特殊性质/说明 |
-| :--- | :---: | :--- | ---: |
+| :--- | :---: | :--- | :---: |
 | `> <内容>;` | 读取$0写入标准输出 | `> "Hello World!";` |
 | `<坑位> <;` | 从标准输入中读取一个字节写入$0 | `input <;` |
 | `<变量名> ?- <内容>;` | 以名字$0在此作用域中声明变量并定义其值为$1，如果变量在该作用域中已经被声明，那么重新赋值 | `a ?- 24` | 这可以作为`<内容>`的填入项，作为`<内容>`的填入项时，它的值为$1 |
@@ -58,7 +61,7 @@ A programming language where syntax relies entirely on symbols for semantics.
 
 ## 从源文件开始对于语义做出理解
 
-> 此部分不保证准确，一切意识及为主
+> 此部分不保证准确，一切以实际为主
 
 - 扫描所有字符串字面量、数字字面量，将其移动到不变数据区，替换转义字符，并且不参与后续环节，除非显式指定，对于其原先所在位置替换为指向字符串字面量的变量，其变量名应该是字符串的哈希并且不会与产生时存在的变量名冲突，同时满足变量名命名规范
 - 按照`\n`分割源文件，删去以`;`开头的行，然后再将其重新组装
@@ -73,5 +76,5 @@ A programming language where syntax relies entirely on symbols for semantics.
 
 ---
 
-Copyright © 2026, 2027
-alittleshark-dev, Vingturbo
+Copyright © 2026, 2027\
+[alittleshark-dev](https://github.com/alittleshark-dev), [Vingturbo](https://github.com/Vingturbo)
