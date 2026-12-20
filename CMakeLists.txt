@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(cxkf VERSION 0.0.1 LANGUAGES C CXX)
+project(crap-c VERSION 0.0.1 LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_C_STANDARD 11)
@@ -37,17 +37,17 @@ file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS
 # # 把 FLTK 源码树作为子项目接入
 # add_subdirectory(src/lib/fltk EXCLUDE_FROM_ALL)
 
-# # 定义可执行文件目标
-# add_executable(cxkf ${SOURCES})
+# 定义可执行文件目标
+add_executable(crap-c ${SOURCES})
 
 # # 链接 FLTK
-# target_link_libraries(cxkf PRIVATE
+# target_link_libraries(crap-c PRIVATE
 #     fltk::images
 #     fltk::gl
 #     fltk::forms
 # )
 
-# target_compile_definitions(cxkf PRIVATE
+# target_compile_definitions(crap-c PRIVATE
 #     MG_TLS=MG_TLS_BUILTIN
 #     XXH_VECTOR=XXH_SCALAR
 # )
@@ -55,7 +55,7 @@ file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS
 # 优化选项
 if(CMAKE_BUILD_TYPE STREQUAL "MinSizeRel")
 
-    target_compile_options(cxkf PRIVATE
+    target_compile_options(crap-c PRIVATE
         -Wall
         -Wextra
         -Werror
@@ -66,7 +66,7 @@ if(CMAKE_BUILD_TYPE STREQUAL "MinSizeRel")
         -fPIC
     )
 
-    target_link_options(cxkf PRIVATE
+    target_link_options(crap-c PRIVATE
         -Wl,--gc-sections
         -s
     )
@@ -74,7 +74,7 @@ endif()
 
 if(CMAKE_BUILD_TYPE STREQUAL "Release")
 
-    target_compile_options(cxkf PRIVATE
+    target_compile_options(crap-c PRIVATE
         -Wall
         -Wextra
         -Werror
@@ -84,7 +84,7 @@ if(CMAKE_BUILD_TYPE STREQUAL "Release")
         -fPIC
     )
 
-    target_link_options(cxkf PRIVATE
+    target_link_options(crap-c PRIVATE
         -Wl,--gc-sections
         -s
     )
@@ -92,11 +92,11 @@ endif()
 
 if(CMAKE_BUILD_TYPE STREQUAL "Debug")
 
-    target_compile_definitions(cxkf PRIVATE
+    target_compile_definitions(crap-c PRIVATE
         __DEBUG__
     )
 
-    target_compile_options(cxkf PRIVATE
+    target_compile_options(crap-c PRIVATE
         -Wall
         -Wextra
         -Werror
